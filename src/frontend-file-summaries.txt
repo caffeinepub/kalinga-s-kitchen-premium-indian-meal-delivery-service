@@ -1,0 +1,17 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH color system, premium motion utilities (reveal-section, micro-lift, micro-scale, micro-glow, micro-shine), parallax utilities, custom accordion trigger styling, and comprehensive reduced-motion support.",
+  "frontend/src/App.tsx": "Main application component managing Anti-Tiffin section visibility state and composing all sections (Header, Hero, AntiTiffinSection, SubscriptionPlans, BMICalculator, TrustFooter, WhatsAppButton) with black background theme, excluding the MenuSection.",
+  "frontend/src/components/Hero.tsx": "Hero section with interactive accordion, modal, reveal animations, micro-interactions, and subtle parallax effects on background gradient and hero image layers; fixed TypeScript import by adding ReactNode from 'react'.",
+  "frontend/src/components/MenuSection.tsx": "Interactive menu section with black background, FitMeal-inspired card layout, lunch/dinner tabs, 7-day cultural cuisine cards with clean hover effects, modern animations, and non-veg highlights section.",
+  "frontend/src/components/SubscriptionPlans.tsx": "Subscription plans section with reveal animations, micro-interactions, and subtle parallax background gradient layer.",
+  "frontend/src/components/TrustFooter.tsx": "Footer with reveal animations for trust badges and content sections, micro-scale effects on logo and social icons, and micro-lift effects on all links.",
+  "frontend/src/components/WhatsAppButton.tsx": "Floating WhatsApp button with micro-scale and micro-glow hover effects for premium interaction feel.",
+  "frontend/src/hooks/useQueries.ts": "Minimal queries hook file as no backend data fetching is required for this static content application.",
+  "frontend/src/components/Header.tsx": "Sticky header with logo, navigation links, reveal animation on mount, and micro-interaction hover effects on all interactive elements.",
+  "frontend/src/components/AntiTiffinSection.tsx": "Full-screen overlay with custom close icon, cursor-responsive effects, reveal animations for story sections, and micro-interactions on all interactive elements; fixed TypeScript import by adding ReactNode from 'react'.",
+  "frontend/src/components/BMICalculator.tsx": "Interactive BMI calculator with reveal animations for header and card, micro-glow effect on result display, and micro-lift effects on recommendation boxes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended theme including OKLCH color tokens, custom font families (Cormorant Garamond for sans-serif and Cinzel Decorative for headings), border radius, box shadows, and animation keyframes for accordion components.",
+  "frontend/src/hooks/useRevealOnScroll.ts": "Custom React hook using IntersectionObserver to trigger reveal animations on scroll with automatic reduced-motion support.",
+  "frontend/src/components/OpulentIcon.tsx": "Reusable component for rendering custom opulent icon assets with consistent sizing, accessibility attributes, and hover effects.",
+  "frontend/src/hooks/useParallax.ts": "Custom React hook that provides subtle parallax scroll effects using requestAnimationFrame with automatic prefers-reduced-motion detection and disabling."
+}

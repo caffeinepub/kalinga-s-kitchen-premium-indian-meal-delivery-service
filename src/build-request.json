@@ -1,0 +1,38 @@
+{
+  "kind": "build_request",
+  "title": "Retry build/deployment and fix deployment failure",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-15",
+      "text": "Retry the application build and deployment, and if the deployment fails again, identify and fix the underlying build/deploy error(s) so the project deploys successfully.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "build"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A fresh build completes successfully with no TypeScript errors in the frontend and no Motoko compilation errors in the backend.",
+        "The deployment completes successfully after the retry.",
+        "If changes were required to fix deployment, they are limited to what is necessary to resolve the failure and do not introduce unrelated feature work."
+      ]
+    }
+  ],
+  "constraints": [
+    "Respect the single-actor backend architecture (all Motoko logic in backend/main.mo); create backend/migration.mo only if a state upgrade is required.",
+    "Do not edit frontend immutable paths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui (compose instead).",
+    "Use English for any user-facing text."
+  ],
+  "nonGoals": [
+    "Implementing new homepage/UI features unrelated to resolving the build/deployment failure.",
+    "Changing authentication approach beyond the existing Internet Identity integration."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

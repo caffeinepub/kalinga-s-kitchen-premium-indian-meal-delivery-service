@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 15,
+  "summary": "Kalinga’s Kitchen website deployed with a FitMeal-inspired layout; homepage updates include removing the weekly menu section, changing a button’s text to “market disruption masterplan” that opens a modal popup with the provided business-plan text, adding an interactive/creative layout section after the homepage header presenting the same points (button may be moved/removed for a clean design), refining the overall site with subtle animations and custom opulent interaction icons across the entire webpage, adding a light parallax effect where it best fits the design, and adding a homepage Press Release section below the 5 interactive pillar/bullet points that lists multiple press release entries (content to be provided) where each entry links to its own dedicated page and matches the current premium interactive style.",
+  "architectural_notes": [
+    "Add site-wide subtle animation/motion polish and custom iconography, ensuring performance-friendly implementation and consistent styling across components.",
+    "Implement a light, performance-friendly parallax effect only where it enhances the premium feel; keep motion subtle and avoid harming scroll/jank/accessibility.",
+    "Ensure the CTA button’s visual all-caps styling uses CSS (e.g., text-transform: uppercase) without changing the underlying label string when exact text matching is required.",
+    "Implement press release entries as routable detail pages (one page per entry) linked from the homepage section; keep styling consistent with the premium interactive system."
+  ],
+  "known_issues": [
+    "Potential requirement conflict: button label must be exactly “market disruption masterplan” while also being displayed in all caps; implement via styling to avoid changing the literal text.",
+    "Deployment/build attempt failed previously; user is requesting a retry of the build/deployment."
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-update-the-selected-homepage-hero-cta-button-xpath-html-1-body-1-div-1-div-1-section-1-div-1-div-1-div-1-div-1-button-1-so-its-label-is-exactly-market-disruption-masterplan",
+      "title": "Update the selected homepage hero CTA button (XPath: /html[1]/body[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/button[1]) so its label is exactly: \"market disruption masterplan\".",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-change-the-click-behavior-of-the-selected-homepage-hero-cta-button-xpath-html-1-body-1-div-1-div-1-section-1-div-1-div-1-div-1-div-1-button-1-to-open-a-modal-popup-that-displays-the-full-provided-kalinga-s-kitchen-plans-to-modernize-business-plan-text-formatted-for-readability-headings-for-sections-1-5-and-bullets-for-subpoints",
+      "title": "Change the click behavior of the selected homepage hero CTA button (XPath: /html[1]/body[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/button[1]) to open a modal popup that displays the full provided “Kalinga’s Kitchen plans to modernize…” business-plan text, formatted for readability (headings for sections 1–5 and bullets for subpoints).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-within-the-selected-hero-content-container-xpath-html-1-body-1-div-1-div-1-section-1-div-1-div-1-div-1-add-an-interactive-visually-creative-layout-directly-after-the-homepage-hero-header-the-main-headline-that-presents-the-same-modernization-plan-points-intro-pillars-1-5-the-layout-should-be-interactive-e-g-accordion-tabs-stepper-cards-and-organized-for-scannability",
+      "title": "Within the selected hero content container (XPath: /html[1]/body[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]), add an interactive, visually creative layout directly after the homepage hero header (the main headline) that presents the same modernization plan points (intro + pillars 1–5). The layout should be interactive (e.g., accordion/tabs/stepper/cards) and organized for scannability.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-adjust-the-contents-layout-within-the-selected-hero-content-container-xpath-html-1-body-1-div-1-div-1-section-1-div-1-div-1-div-1-so-the-button-and-new-interactive-content-look-clean-and-organized-you-may-move-the-button-within-this-container-or-remove-it-if-needed-for-a-cleaner-design-but-if-removed-then-provide-an-alternative-visible-trigger-within-the-same-container-that-opens-the-same-modal-with-the-same-button-label-text",
+      "title": "Adjust the contents/layout within the selected hero content container (XPath: /html[1]/body[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]) so the button and new interactive content look clean and organized; you may move the button within this container or remove it if needed for a cleaner design, but if removed then provide an alternative visible trigger within the same container that opens the same modal with the same button label text.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-subtle-tasteful-ui-animations-across-the-entire-webpage-header-hero-antitiffinsection-overlay-subscriptionplans-bmicalculator-trustfooter-whatsappbutton-including-gentle-section-enter-reveal-effects-and-small-hover-press-micro-interactions-on-interactive-elements-buttons-cards-accordion-triggers-links-while-keeping-the-overall-motion-minimal-and-premium",
+      "title": "Apply subtle, tasteful UI animations across the entire webpage (Header, Hero, AntiTiffinSection overlay, SubscriptionPlans, BMICalculator, TrustFooter, WhatsAppButton), including gentle section enter/reveal effects and small hover/press micro-interactions on interactive elements (buttons, cards, accordion triggers, links), while keeping the overall motion minimal and premium.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-introduce-a-custom-opulent-but-subtle-interaction-icon-set-and-use-it-across-the-webpage-for-interaction-affordances-e-g-accordion-expand-collapse-indicator-modal-close-icon-subtle-button-cta-adornments-where-appropriate-replacing-generic-ui-icons-where-they-currently-appear-in-interactive-contexts",
+      "title": "Introduce a custom “opulent but subtle” interaction icon set and use it across the webpage for interaction affordances (e.g., accordion expand/collapse indicator, modal close icon, subtle button/CTA adornments where appropriate), replacing generic UI icons where they currently appear in interactive contexts.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-required-custom-icon-image-assets-as-static-files-under-frontend-public-assets-generated-and-update-components-to-reference-these-static-assets-directly-do-not-serve-icons-through-the-backend",
+      "title": "Add the required custom icon image assets as static files under frontend/public/assets/generated and update components to reference these static assets directly (do not serve icons through the backend).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-light-parallax-scroll-effect-on-the-homepage-applying-it-where-it-best-fits-the-existing-design-at-minimum-in-the-hero-section-while-keeping-the-motion-subtle-and-consistent-with-the-current-premium-minimal-animation-style",
+      "title": "Implement a light parallax scroll effect on the homepage, applying it where it best fits the existing design (at minimum in the Hero section), while keeping the motion subtle and consistent with the current premium/minimal animation style.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-only-the-selected-button-element-html-1-body-1-div-1-div-1-section-1-div-2-div-1-div-1-div-2-button-1-so-its-visible-label-is-rendered-in-all-caps-uppercase-using-styling-e-g-css-text-transform-without-changing-the-underlying-literal-button-text-content",
+      "title": "Update ONLY the selected button element (/html[1]/body[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[2]/button[1]) so its visible label is rendered in all caps (uppercase) using styling (e.g., CSS/text transform), without changing the underlying literal button text content.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-only-the-selected-button-s-image-element-html-1-body-1-div-1-div-1-section-1-div-2-div-1-div-1-div-2-button-1-img-1-retains-correct-sizing-alignment-after-the-button-s-uppercase-styling-is-applied-with-no-unintended-distortion-or-layout-shift",
+      "title": "Ensure ONLY the selected button’s image element (/html[1]/body[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[2]/button[1]/img[1]) retains correct sizing/alignment after the button’s uppercase styling is applied, with no unintended distortion or layout shift.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-press-releases-section-on-the-homepage-positioned-directly-below-the-existing-5-interactive-modernization-pillar-bullet-points-the-accordion-list-in-the-hero-area-and-ensure-the-section-matches-the-current-premium-interactive-design-cards-subtle-micro-interactions-and-reveal-on-scroll-behavior-consistent-with-the-rest-of-the-site",
+      "title": "Add a new “Press Releases” section on the homepage positioned directly below the existing 5 interactive modernization pillar bullet points (the accordion list) in the Hero area, and ensure the section matches the current premium interactive design (cards, subtle micro-interactions, and reveal-on-scroll behavior consistent with the rest of the site).",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-support-for-multiple-press-release-entries-using-a-simple-easily-editable-frontend-data-structure-placeholder-content-for-now-to-be-replaced-by-user-provided-content-later-each-entry-must-include-at-minimum-a-stable-identifier-slug-title-date-short-excerpt-summary-and-full-body-content-for-the-dedicated-page-view",
+      "title": "Implement support for multiple press release entries using a simple, easily editable frontend data structure (placeholder content for now, to be replaced by user-provided content later). Each entry must include at minimum a stable identifier/slug, title, date, short excerpt/summary, and full body content for the dedicated page view.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-make-each-press-release-entry-on-the-homepage-clickable-and-open-its-own-dedicated-press-release-page-within-the-app-client-side-navigation-including-a-clear-way-to-return-to-the-homepage",
+      "title": "Make each press release entry on the homepage clickable and open its own dedicated press release page within the app (client-side navigation), including a clear way to return to the homepage.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-basic-not-found-handling-for-invalid-nonexistent-press-release-routes-so-the-app-displays-a-user-friendly-message-and-a-path-back-to-the-homepage",
+      "title": "Add basic not-found handling for invalid/nonexistent press release routes so the app displays a user-friendly message and a path back to the homepage.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-retry-the-application-build-and-deployment-and-if-the-deployment-fails-again-identify-and-fix-the-underlying-build-deploy-error-s-so-the-project-deploys-successfully",
+      "title": "Retry the application build and deployment, and if the deployment fails again, identify and fix the underlying build/deploy error(s) so the project deploys successfully.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Remove the weekly menu section displayed on the homepage",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Change homepage button text to “market disruption masterplan” and open a modal popup displaying the provided business-plan text on click",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add a visually creative interactive layout after the homepage header to present the provided modernization pillars; move or remove the existing button as needed for a clean, organized design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Apply subtle, tasteful animations across the entire webpage and add custom opulent-but-subtle interaction icons (style chosen freely) to refine the interactive layout and broader UI",
+      "reqIds": [],
+      "status": "in_progress"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add a light parallax effect applied where it best fits the existing design (hero and/or other homepage sections at implementer discretion)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Render the homepage hero CTA button text in all caps (uppercase styling)",
+      "reqIds": [],
+      "status": "in_progress"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add a Press Release section on the homepage below the 5 interactive pillar/bullet points; display multiple entries (content to be provided) and have each entry open its own dedicated page, matching the current premium interactive design",
+      "reqIds": [],
+      "status": "in_progress"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Kalinga’s Kitchen",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

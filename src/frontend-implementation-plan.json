@@ -1,0 +1,28 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix frontend build issues to enable successful deployment",
+  "requirements": [
+    {
+      "id": "REQ-15",
+      "summary": "Resolve any frontend build/TypeScript issues that can cause deployment failure, keeping changes minimal and focused on the failing build.",
+      "acceptanceCriteria": [
+        "A fresh build completes successfully with no TypeScript errors in the frontend and no Motoko compilation errors in the backend.",
+        "The deployment completes successfully after the retry.",
+        "If changes were required to fix deployment, they are limited to what is necessary to resolve the failure and do not introduce unrelated feature work."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Fix TypeScript build failures by removing usage of the React namespace type (e.g., React.ReactNode) without importing it, and adjust imports to be TS-safe (e.g., import ReactNode from 'react'). Also replace '@/components/ui/…' imports with relative imports if the build is failing due to unresolved path aliases."
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Verify all imports used by Hero compile in the deployment environment (lucide-react, shadcn/ui components) and align to the existing project module resolution to eliminate any remaining TS/module resolution errors."
+        }
+      ]
+    }
+  ]
+}
